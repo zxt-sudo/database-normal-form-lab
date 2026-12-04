@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据库范式互动练习站</title><meta name="description" content="从候选码到第四范式，逐步练习数据库规范化。">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="bar"><div class="brand"><span class="logo" aria-hidden="true">▤</span> 数据库范式互动练习站</div><nav aria-label="主导航"><button data-page="practice">互动练习</button><button data-page="reference">范式速查</button><button data-page="bcnf">BCNF 专题</button></nav></div></header>
+<main class="wrap">
+<section class="hero"><span class="eyebrow">数据库原理 / 关系数据库设计</span><h1>从依赖出发，判断范式</h1><p>读懂关系模式，找出候选码，再沿着 1NF 到 4NF 逐步验证。</p></section>
+<div id="practice" class="layout">
+<aside class="panel syllabus"><div class="aside-head"><h2>例题目录</h2><span id="progress"></span></div><div class="track"><div id="meter"></div></div><div id="cases"></div></aside>
+<div class="work"><section class="panel schema" id="schema"></section><section class="panel quiz" id="quiz"></section></div>
+<aside class="side"><section class="panel guide"><h2>判断路线</h2><div id="route"></div></section><section class="focus"><h2>为什么是 BCNF？</h2><p>先找决定因素，再问它能否决定整行。用两条依赖链，看 BCNF 如何卡住部分依赖和传递依赖。</p><button data-page="bcnf">查看专题</button></section></aside>
+</div>
+<section class="panel article" id="reference" hidden></section>
+<section class="panel article" id="bcnf" hidden></section>
+<footer>数据库原理 · 关系数据库设计</footer>
+</main><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6493570bad108c9',t:'MTc5NjM3MDUwNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6493570bad108c9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
